@@ -1,0 +1,57 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript - Drag and Drop Demo</title>
+    <link rel="stylesheet" href="css/style.css">	
+</head>
+
+<body>
+	<h1>Deutsch Drag and Drop</h1>
+	<div class="container"> 
+		<div class="movers"> 
+			<div class="drops" id="drop1" draggable="true">Woher kommst du? </div>
+			<div class="drops" id="drop2" draggable="true">Wo wohnst du jetz? </div>
+			<div class="drops" id="drop3" draggable="true">Was studierst du hier? </div>
+			<div class="drops" id="drop4" draggable="true">Sprichst du Deutsch als Muttersprache? </div>
+			<div class="drops" id="drop5" draggable="true">Sprichst du auch Französisch? </div>
+		</div>
+		<br>
+        <div class="drop-targets">
+			
+			<table>
+				<tr>
+				  <td >1. <div class="targets" id="target1"></div></td>	<td>4. <div class="targets" id="target4"></div></td>
+				</tr>
+				<tr>
+					<td>Ich komme aus der Schweiz. Meine Mutter ist Schweizerin, mein Vater ist Deutscher.</td>
+					<td>Ja, Deutsch ist meine MutterSprache. Ich komme aus Zürich. Dort spricht man Deutsch.</td>
+				</tr>  
+				<tr>
+			
+			<td>2. <div class="targets" id="target2"></div> </td>	<td>5. <div class="targets" id="target5"></div> </td>
+				</tr>
+				  <tr>
+					  <td>Ich wohne in Tübingen.</td>
+					  <td>Ja, ich spreche seht gut Französisch. Aber Italienisch spreche ich nicht so gut. In der Schweiz spricht man vier Sprachen.</td>
+				  </tr>  
+				  <tr>
+					<td id="f3">3. <div class="targets" id="target3"></div></td>	
+				</tr>
+				  <tr>
+					  <td>Wirtschaft</td>
+					  
+				  </tr> 
+				 
+			</table>	
+
+			
+
+        </div>
+    </div>
+	
+	<script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,97 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 16px;
+    background-color: #fff;
+    overflow: hidden;
+}
+
+h1 {
+    color: rgb(80, 4, 4);
+}
+
+.container {
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 20px;
+    border: 5px solid red;
+
+}
+
+.drop-targets {
+    /* position: relative; */
+   /*  display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+
+    margin: 20px 0; */
+}
+.movers{
+    width: 70%;
+    height: 15%;
+    border: solid 1px black;
+    padding: 5px;
+	display: flex;
+    /*justify-content: space-around;*/
+    flex-wrap: wrap;
+}
+/*.movers :nth-child(1) { order: 2; }
+.movers :nth-child(2) { order: 3; }
+.movers :nth-child(3) { order: 1; }*/
+#drop1{ order: 2; }
+#drop2{ order: 3; }
+#drop1{ order: 1; }
+        
+
+.targets {
+    /* position: absolute; */
+    height: 33px;
+    width: 500px;
+    border: solid 3px #ccc;
+    background-color: #D8F5C0;
+    margin: 2px;
+    display: flex;
+    justify-content: flex-start;
+}
+
+
+
+.drag-over {
+    border: dashed 3px red;
+}
+
+.drops {
+	font-size: larger;
+    padding-left: 10px;
+}
+
+
+
+.hide {
+    display: none;
+}
+table  {
+    margin: auto;
+    border: 1px solid green;
+    border-collapse:collapse ;
+  }
+table {
+    width: 50%;
+}
+tr {
+    height: 70px;
+    
+}
+td {
+    font-size: larger;
+    width: 50%;
+}
